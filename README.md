@@ -7,8 +7,10 @@ Course: Web Design and Programming
 
 Group Members & Contributions:
 1. Mohammed Nasser A-Shayeb  - Full source code 
-2. Mohammed Bandar Al-Omari - assiting
-3. Abdullah Bin Majed Bin Jumaan - style.css & assisting
+2. Abdullah Bin Majed Bin Jumaan - assiting
+3. Mohammed Bandar Al-Omari - style.css & assisting
+
+
 note: we had to use a base code from AI to start with
 
 
