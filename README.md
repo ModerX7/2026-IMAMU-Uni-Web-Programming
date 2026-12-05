@@ -11,3 +11,10 @@ Group Members & Contributions:
 3. Abdullah Bin Majed Bin Jumaan - style.css & assisting
 note: we had to use a base code from AI to start with
 
+
+
+
+
+
+
+how to run the site *locally* first open COMMAND PROMPT on the folder that have the sites file, run php -S localhost:8000, then open index on the web, for any error or problems don't hesitate to warn us, Thanks!. 
