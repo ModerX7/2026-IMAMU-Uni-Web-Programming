@@ -1,0 +1,132 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "title": "HTML & CSS Crash Course Notes",
+      "subject": "Web Development",
+      "type": "Summary Notes",
+      "level": "Beginner",
+      "sharedBy": "Abdullah Bin Jumaan",
+      "description": "Structured cheat sheet covering semantic HTML5 tags, Flexbox, and CSS Grid layouts."
+    },
+    {
+      "id": 2,
+      "title": "JavaScript DOM & Fetch API Guide",
+      "subject": "Web Development",
+      "type": "Tutorial",
+      "level": "Intermediate",
+      "sharedBy": "Mohammed Al-Omari",
+      "description": "Step-by-step examples on reading JSON files with fetch() and filtering DOM elements."
+    },
+    {
+      "id": 3,
+      "title": "PHP Form Handling & Validation Lab",
+      "subject": "Web Development",
+      "type": "Code Lab",
+      "level": "Intermediate",
+      "sharedBy": "Mohammed Al-Shayeb",
+      "description": "Practical examples of $_POST validation, htmlspecialchars(), and server-side error handling."
+    },
+    {
+      "id": 4,
+      "title": "Data Structures: Trees & Graphs",
+      "subject": "Computer Science",
+      "type": "Video & Slides",
+      "level": "Advanced",
+      "sharedBy": "Sara Al-Qahtani",
+      "description": "Visual walkthrough of binary search trees, BFS, and DFS traversal algorithms."
+    },
+    {
+      "id": 5,
+      "title": "Calculus II Integration Techniques",
+      "subject": "Mathematics",
+      "type": "Practice Set",
+      "level": "Intermediate",
+      "sharedBy": "Faisal Al-Harbi",
+      "description": "40 solved problems covering integration by parts, partial fractions, and trigonometric substitution."
+    },
+    {
+      "id": 6,
+      "title": "Database SQL Normalization Workbook",
+      "subject": "Databases",
+      "type": "Workbook",
+      "level": "Beginner",
+      "sharedBy": "Noura Al-Dosari",
+      "description": "Exercises taking unnormalized tables step-by-step from 1NF to 3NF with ER diagrams."
+    },
+    {
+      "id": 7,
+      "title": "Linear Algebra Exam Revision Sheet",
+      "subject": "Mathematics",
+      "type": "Summary Notes",
+      "level": "Beginner",
+      "sharedBy": "Khalid Al-Mutairi",
+      "description": "Key formulas for matrix determinants, eigenvalues, eigenvectors, and vector spaces."
+    },
+    {
+      "id": 8,
+      "title": "Object-Oriented Programming in Java",
+      "subject": "Computer Science",
+      "type": "Tutorial",
+      "level": "Beginner",
+      "sharedBy": "Reem Al-Otaibi",
+      "description": "Clear examples of inheritance, polymorphism, interfaces, and exception handling."
+    }
+  ],
+  "groups": [
+    {
+      "id": 101,
+      "name": "CS0135 Web Builders",
+      "subject": "Web Development",
+      "schedule": "Sundays & Tuesdays, 4:00 PM",
+      "location": "Main Library - Room 204",
+      "seatsAvailable": 2,
+      "focus": "Building responsive web projects with HTML, CSS, JS, and PHP."
+    },
+    {
+      "id": 102,
+      "name": "Algorithms & Problem Solving",
+      "subject": "Computer Science",
+      "schedule": "Mondays, 5:30 PM",
+      "location": "Online (Discord / Teams)",
+      "seatsAvailable": 4,
+      "focus": "Weekly coding challenges and midterm exam preparation."
+    },
+    {
+      "id": 103,
+      "name": "Math & Calculus Peer Circle",
+      "subject": "Mathematics",
+      "schedule": "Wednesdays, 3:00 PM",
+      "location": "Engineering Building - Lounge B",
+      "seatsAvailable": 3,
+      "focus": "Solving past exam papers and reviewing weekly problem sets."
+    },
+    {
+      "id": 104,
+      "name": "SQL & Backend Pioneers",
+      "subject": "Databases",
+      "schedule": "Thursdays, 6:00 PM",
+      "location": "Online (Teams)",
+      "seatsAvailable": 5,
+      "focus": "Relational schema design, SQL queries, and backend integration."
+    },
+    {
+      "id": 105,
+      "name": "Java OOP Study Squad",
+      "subject": "Computer Science",
+      "schedule": "Tuesdays, 1:00 PM",
+      "location": "IT College - Lab 102",
+      "seatsAvailable": 2,
+      "focus": "Lab assignments review and object-oriented design patterns."
+    },
+    {
+      "id": 106,
+      "name": "Frontend UI/UX Practice Group",
+      "subject": "Web Development",
+      "schedule": "Thursdays, 2:00 PM",
+      "location": "Central Café Study Zone",
+      "seatsAvailable": 3,
+      "focus": "CSS layouts, accessibility, and clean user interface design."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group For Study | Study Groups</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Group For Study</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="groups.html" class="active">Study Groups</a></li>
+                <li><a href="join.php">Join Us</a></li>
+                <li><a href="about.html">About</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Active Study Groups</h1>
+            <p>Find a study circle that matches your courses and schedule, then apply on the Join Us page.</p>
+        </section>
+
+        <section class="controls-section">
+            <div class="filter-bar">
+                <div class="control-group">
+                    <label for="groupSearchInput">Search Group or Topic</label>
+                    <input type="text" id="groupSearchInput" placeholder="e.g. Library, Online, Java...">
+                </div>
+
+                <div class="control-group">
+                    <label for="groupSubjectFilter">Filter by Subject</label>
+                    <select id="groupSubjectFilter">
+                        <option value="all">All Subjects</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Databases">Databases</option>
+                    </select>
+                </div>
+
+                <button type="button" id="groupResetBtn" class="btn btn-outline">Clear Filters</button>
+            </div>
+            <p id="groupsCount" class="results-count">Loading study groups...</p>
+        </section>
+
+        <section class="listings-section">
+            <div id="groupsGrid" class="cards-grid">
+                <!-- Loaded dynamically from data.json via script.js -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Group For Study. Built for students, by students.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
