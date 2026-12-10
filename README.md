@@ -4,12 +4,12 @@
 
 Project Title: Group For Study
 Course: Web Design and Programming
-
+    
 Group Members & Contributions:
-1. Mohammed Nasser A-Shayeb  - Full source code 
-2. Abdullah Bin Majed Bin Jumaan - assisting
-3. Mohammed Bandar Al-Omari - style.css & assisting
-4. Hussam Alluhayan - assisting
+1. Mohammed Nasser A-Shayeb  - JS,CSS,ASSISTING
+2. Abdullah Bin Majed Bin Jumaan - ASSISTING
+3. Mohammed Bandar Al-Omari - CSS,ASSISTING
+4. Hussam Alluhayan - PHP,ASSISTING
 
 
 note: we had to use a base code from AI to start with
